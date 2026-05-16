@@ -27,23 +27,16 @@ export default function LandingPage() {
       <NavbarLayoutFloatingInline
       navItems={[
         {
-          name: "Home",
-          id: "/",
-        },
+          name: "Home",          id: "/"},
         {
-          name: "Services",
-          id: "/services",
-        },
+          name: "Services",          id: "/services"},
         {
-          name: "Portfolio",
-          id: "/portfolio",
-        },
+          name: "Portfolio",          id: "/portfolio"},
         {
-          name: "Contact",
-          id: "/contact",
-        },
+          name: "Contact",          id: "/contact"},
       ]}
       brandName="CREATIQ"
+      button={{ text: "Contact", href: "/contact" }}
     />
   </div>
 
@@ -57,15 +50,9 @@ export default function LandingPage() {
       description="Une sélection de nos projets récents."
       features={[
         {
-          title: "Luxe Hospitality",
-          description: "Refonte digitale complète.",
-          imageSrc: "http://img.b2bpic.net/free-photo/hex-textured-background-networking_23-2150080750.jpg",
-        },
+          title: "Luxe Hospitality",          description: "Refonte digitale complète.",          imageSrc: "http://img.b2bpic.net/free-photo/hex-textured-background-networking_23-2150080750.jpg"},
         {
-          title: "Tech Startup",
-          description: "Dashboard SaaS moderne.",
-          imageSrc: "http://img.b2bpic.net/free-photo/3d-abstract-background-with-flowing-hexagonal-grid-design_1048-11285.jpg",
-        },
+          title: "Tech Startup",          description: "Dashboard SaaS moderne.",          imageSrc: "http://img.b2bpic.net/free-photo/3d-abstract-background-with-flowing-hexagonal-grid-design_1048-11285.jpg"},
       ]}
     />
   </div>
@@ -80,18 +67,10 @@ export default function LandingPage() {
       description="Valeur ajoutée pour nos clients."
       metrics={[
         {
-          id: "p1",
-          value: "200%",
-          title: "Traffic",
-          description: "Growth rate.",
-          icon: TrendingUp,
+          id: "p1",          value: "200%",          title: "Traffic",          description: "Growth rate.",          icon: TrendingUp,
         },
         {
-          id: "p2",
-          value: "5ms",
-          title: "Speed",
-          description: "Load time.",
-          icon: Zap,
+          id: "p2",          value: "5ms",          title: "Speed",          description: "Load time.",          icon: Zap,
         },
       ]}
     />
@@ -103,29 +82,19 @@ export default function LandingPage() {
         {
           items: [
             {
-              label: "Services",
-              href: "/services",
-            },
+              label: "Services",              href: "/services"},
             {
-              label: "Portfolio",
-              href: "/portfolio",
-            },
+              label: "Portfolio",              href: "/portfolio"},
             {
-              label: "Contact",
-              href: "/contact",
-            },
+              label: "Contact",              href: "/contact"},
           ],
         },
         {
           items: [
             {
-              label: "Privacy Policy",
-              href: "#",
-            },
+              label: "Privacy Policy",              href: "#"},
             {
-              label: "Terms of Service",
-              href: "#",
-            },
+              label: "Terms of Service",              href: "#"},
           ],
         },
       ]}
