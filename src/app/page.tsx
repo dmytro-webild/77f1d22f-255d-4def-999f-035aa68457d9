@@ -44,7 +44,7 @@ export default function LandingPage() {
       background={{ variant: "gradient-bars" }}
       title="We accelerate Montreal businesses through digital transformation."
       description="We don't just build sites; we craft performance-driven digital assets that capture market share and elevate your business value."
-      buttons={[{ text: "See our work", href: "/portfolio" }]}
+      buttons={[{ text: "Get Your Strategy Session", href: "/contact" }]}
       imageSrc="http://img.b2bpic.net/free-photo/brutalist-inspiration-architecture-background_23-2149162901.jpg"
     />
   </div>
