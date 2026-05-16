@@ -9,7 +9,7 @@ import MetricCardOne from '@/components/sections/metrics/MetricCardOne';
 import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
 import TestimonialCardSixteen from '@/components/sections/testimonial/TestimonialCardSixteen';
 import TextSplitAbout from '@/components/sections/about/TextSplitAbout';
-import { Award, CheckCircle, Shield } from "lucide-react";
+import { Award, CheckCircle, Shield, ArrowRight } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -42,7 +42,7 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroBillboardScroll
       background={{ variant: "gradient-bars" }}
-      title="We accelerate Montreal businesses through digital transformation."
+      title="Montreal's catalyst for high-growth business outcomes."
       description="We don't just build sites; we craft performance-driven digital assets that capture market share and elevate your business value."
       buttons={[{ text: "Get Your Strategy Session", href: "/contact" }]}
       imageSrc="http://img.b2bpic.net/free-photo/brutalist-inspiration-architecture-background_23-2149162901.jpg"
@@ -56,6 +56,7 @@ export default function LandingPage() {
       description={[
         "Creatiq partners with Montreal entrepreneurs to turn ambitious visions into scalable, high-conversion digital ecosystems.",        "Our agency focuses on results: increased revenue, streamlined operations, and brand authority that stands out in a competitive local market."
       ]}
+      buttons={[{ text: "Start Your Growth Journey", href: "/contact" }]}
     />
   </div>
 
@@ -112,6 +113,7 @@ export default function LandingPage() {
         { value: "100%", label: "Satisfaction" },
         { value: "6+", label: "Sectors" },
       ]}
+      buttons={[{ text: "Join Our Growing Community", href: "/contact" }]}
       title="Success Stories"
       description="Real outcomes for real businesses."
     />
