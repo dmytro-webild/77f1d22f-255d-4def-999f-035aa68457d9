@@ -29,14 +29,10 @@ export default function LandingPage() {
   <div id="nav" data-section="nav">
       <NavbarLayoutFloatingInline
       navItems={[
-        {
-          name: "Home",          id: "/"},
-        {
-          name: "Services",          id: "/services"},
-        {
-          name: "Portfolio",          id: "/portfolio"},
-        {
-          name: "Contact",          id: "/contact"},
+        { name: "Home", id: "/" },
+        { name: "Services", id: "/services" },
+        { name: "Portfolio", id: "/portfolio" },
+        { name: "Contact", id: "/contact" },
       ]}
       brandName="CREATIQ"
       button={{ text: "Contact", href: "/contact" }}
@@ -45,14 +41,10 @@ export default function LandingPage() {
 
   <div id="hero" data-section="hero">
       <HeroBillboardScroll
-      background={{
-        variant: "gradient-bars"}}
-      title="On ne fait pas des sites, on fait des marques / We don't build websites, we build brands."
-      description="Agence web à Montréal spécialisée pour les entreprises locales. Votre vision, notre code / Montreal web agency specialized for local businesses. Your vision, our code."
-      buttons={[
-        {
-          text: "Voir nos projets / See our work",          href: "/portfolio"},
-      ]}
+      background={{ variant: "gradient-bars" }}
+      title="We accelerate Montreal businesses through digital transformation."
+      description="We don't just build sites; we craft performance-driven digital assets that capture market share and elevate your business value."
+      buttons={[{ text: "See our work", href: "/portfolio" }]}
       imageSrc="http://img.b2bpic.net/free-photo/brutalist-inspiration-architecture-background_23-2149162901.jpg"
     />
   </div>
@@ -60,9 +52,10 @@ export default function LandingPage() {
   <div id="about" data-section="about">
       <TextSplitAbout
       useInvertedBackground={true}
-      title="Votre vision, notre code."
+      title="Your vision, our measurable impact."
       description={[
-        "Creatiq est une agence basée à Montréal dédiée à la transformation numérique des entreprises locales.",        "We combine high-end aesthetic with robust code to help Montreal businesses dominate their niche."]}
+        "Creatiq partners with Montreal entrepreneurs to turn ambitious visions into scalable, high-conversion digital ecosystems.",        "Our agency focuses on results: increased revenue, streamlined operations, and brand authority that stands out in a competitive local market."
+      ]}
     />
   </div>
 
@@ -74,14 +67,17 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Web Development",          description: "High-performance coding.",          imageSrc: "http://img.b2bpic.net/free-photo/3d-futuristic-illustration-with-flowing-cyber-dots_1048-11939.jpg"},
+          title: "Revenue Growth",          description: "High-conversion platforms designed to turn visitors into long-term clients.",          imageSrc: "http://img.b2bpic.net/free-photo/3d-futuristic-illustration-with-flowing-cyber-dots_1048-11939.jpg"
+        },
         {
-          title: "Brand Strategy",          description: "Building identities.",          imageSrc: "http://img.b2bpic.net/free-photo/cyber-intelligence-secure-operations-center-with-usa-flag-big-screen_482257-105777.jpg"},
+          title: "Operational Efficiency",          description: "Digital tools that streamline your business workflows and save administrative time.",          imageSrc: "http://img.b2bpic.net/free-photo/cyber-intelligence-secure-operations-center-with-usa-flag-big-screen_482257-105777.jpg"
+        },
         {
-          title: "UX/UI Design",          description: "Minimalist digital experiences.",          imageSrc: "http://img.b2bpic.net/free-photo/abstract-formed-by-color-dissolving-water_1112-1924.jpg"},
+          title: "Market Authority",          description: "Distinctive digital branding that positions you as a leader in your sector.",          imageSrc: "http://img.b2bpic.net/free-photo/abstract-formed-by-color-dissolving-water_1112-1924.jpg"
+        },
       ]}
-      title="Expertises"
-      description="Des solutions sur mesure pour chaque type d'entreprise."
+      title="Business Outcomes"
+      description="Focusing on the metrics that actually move your business forward."
     />
   </div>
 
@@ -92,18 +88,12 @@ export default function LandingPage() {
       gridVariant="uniform-all-items-equal"
       useInvertedBackground={true}
       metrics={[
-        {
-          id: "m1",          value: "100%",          title: "Satisfaction",          description: "Client success rates.",          icon: CheckCircle,
-        },
-        {
-          id: "m2",          value: "50+",          title: "Mockups",          description: "Design concepts created.",          icon: Award,
-        },
-        {
-          id: "m3",          value: "6",          title: "Sectors",          description: "Industries served.",          icon: Shield,
-        },
+        { id: "m1", value: "100%", title: "Client Success", description: "Measured improvement in client business metrics.", icon: CheckCircle },
+        { id: "m2", value: "50+", title: "Growth Projects", description: "Completed digital transformations for local leaders.", icon: Award },
+        { id: "m3", value: "6", title: "Industries", description: "Proven expertise across diverse high-growth sectors.", icon: Shield },
       ]}
-      title="Nos résultats"
-      description="Des chiffres qui témoignent de notre savoir-faire local."
+      title="Proven Results"
+      description="Data-backed excellence for Montreal enterprises."
     />
   </div>
 
@@ -113,56 +103,25 @@ export default function LandingPage() {
       textboxLayout="split"
       useInvertedBackground={false}
       testimonials={[
-        {
-          id: "1",          name: "Sarah J.",          role: "Owner",          company: "Plumbing Co.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-confident-businesswoman-office_23-2148452664.jpg"},
-        {
-          id: "2",          name: "Marc L.",          role: "CEO",          company: "Restaurant Inc.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-attractive-caucasian-man-white-wall_176420-7271.jpg"},
-        {
-          id: "3",          name: "Chloe T.",          role: "Manager",          company: "Boutique",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/luxury-modern-apartment-with-elegant-interior-design-generated-by-ai_188544-33483.jpg"},
-        {
-          id: "4",          name: "David G.",          role: "Owner",          company: "Gym Montreal",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/young-man-posing-black-white-side-view_23-2149411422.jpg"},
-        {
-          id: "5",          name: "Julie B.",          role: "Founder",          company: "Salon Luxe",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/confident-african-american-businessman-black-classic-jacket-thinking-about-business-while-holding-hand-chin-isolated-dark-background_613910-6611.jpg"},
+        { id: "1", name: "Sarah J.", role: "Owner", company: "Plumbing Co.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/portrait-confident-businesswoman-office_23-2148452664.jpg" },
+        { id: "2", name: "Marc L.", role: "CEO", company: "Restaurant Inc.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/portrait-attractive-caucasian-man-white-wall_176420-7271.jpg" },
+        { id: "3", name: "Chloe T.", role: "Manager", company: "Boutique", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/luxury-modern-apartment-with-elegant-interior-design-generated-by-ai_188544-33483.jpg" },
       ]}
       kpiItems={[
-        {
-          value: "50+",          label: "Projects"},
-        {
-          value: "100%",          label: "Quality"},
-        {
-          value: "6+",          label: "Industries"},
+        { value: "50+", label: "Growth Projects" },
+        { value: "100%", label: "Satisfaction" },
+        { value: "6+", label: "Sectors" },
       ]}
-      title="Ils nous font confiance"
-      description="Une satisfaction garantie pour tous nos clients."
+      title="Success Stories"
+      description="Real outcomes for real businesses."
     />
   </div>
 
   <div id="footer" data-section="footer">
       <FooterLogoEmphasis
       columns={[
-        {
-          items: [
-            {
-              label: "Services",              href: "/services"},
-            {
-              label: "Portfolio",              href: "/portfolio"},
-            {
-              label: "Contact",              href: "/contact"},
-          ],
-        },
-        {
-          items: [
-            {
-              label: "Privacy Policy",              href: "#"},
-            {
-              label: "Terms of Service",              href: "#"},
-          ],
-        },
+        { items: [{ label: "Services", href: "/services" }, { label: "Portfolio", href: "/portfolio" }, { label: "Contact", href: "/contact" }] },
+        { items: [{ label: "Privacy Policy", href: "#" }, { label: "Terms of Service", href: "#" }] },
       ]}
       logoText="CREATIQ"
     />
