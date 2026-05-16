@@ -74,13 +74,19 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Revenue Growth / Croissance des revenus",          description: "High-conversion platforms designed to turn visitors into long-term clients. / Plateformes haute conversion conçues pour transformer les visiteurs en clients fidèles.",          imageSrc: "http://img.b2bpic.net/free-photo/3d-futuristic-illustration-with-flowing-cyber-dots_1048-11939.jpg"
+          title: "Revenue Growth / Croissance des revenus",          
+          description: "High-conversion platforms designed to turn visitors into long-term clients. / Plateformes haute conversion conçues pour transformer les visiteurs en clients fidèles.",          
+          imageSrc: "http://img.b2bpic.net/free-photo/3d-futuristic-illustration-with-flowing-cyber-dots_1048-11939.jpg"
         },
         {
-          title: "Operational Efficiency / Efficacité opérationnelle",          description: "Digital tools that streamline your business workflows and save administrative time. / Outils numériques qui optimisent vos flux de travail et font gagner du temps administratif.",          imageSrc: "http://img.b2bpic.net/free-photo/cyber-intelligence-secure-operations-center-with-usa-flag-big-screen_482257-105777.jpg?_wi=1"
+          title: "Operational Efficiency / Efficacité opérationnelle",          
+          description: "Digital tools that streamline your business workflows and save administrative time. / Outils numériques qui optimisent vos flux de travail et font gagner du temps administratif.",          
+          imageSrc: "http://img.b2bpic.net/free-photo/cyber-intelligence-secure-operations-center-with-usa-flag-big-screen_482257-105777.jpg?_wi=1"
         },
         {
-          title: "Market Authority / Autorité sur le marché",          description: "Distinctive digital branding that positions you as a leader in your sector. / Image de marque numérique distinctive qui vous positionne comme un leader dans votre secteur.",          imageSrc: "http://img.b2bpic.net/free-photo/abstract-formed-by-color-dissolving-water_1112-1924.jpg?_wi=1"
+          title: "Market Authority / Autorité sur le marché",          
+          description: "Distinctive digital branding that positions you as a leader in your sector. / Image de marque numérique distinctive qui vous positionne comme un leader dans votre secteur.",          
+          imageSrc: "http://img.b2bpic.net/free-photo/abstract-formed-by-color-dissolving-water_1112-1924.jpg?_wi=1"
         },
       ]}
       title="Business Outcomes / Résultats commerciaux"
@@ -119,7 +125,7 @@ export default function LandingPage() {
         { value: "100%", label: "Satisfaction / Satisfaction" },
         { value: "6+", label: "Sectors / Secteurs" },
       ]}
-      buttons={[{ text: "Join Our Growing Community", href: "/contact" }]}
+      buttons={[{ text: "Join Our Growing Community / Rejoignez notre communauté", href: "/contact" }]}
       title="See the Results We Deliver / Découvrez nos résultats"
       description="Real outcomes for real businesses. / Des résultats concrets pour des entreprises réelles."
     />
