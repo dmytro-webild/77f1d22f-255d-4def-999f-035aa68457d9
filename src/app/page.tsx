@@ -48,8 +48,8 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroBillboardScroll
       background={{ variant: "gradient-bars" }}
-      title="Montreal Market Leadership Through Digital Growth"
-      description="We craft high-performance digital engines that scale revenue and establish market authority for ambitious Montreal business owners."
+      title="Market Leadership Through Digital Growth"
+      description="Scale your revenue and dominate your market with premier digital growth engines."
       buttons={[{ text: "Get Your Strategy Session", href: "/contact" }]}
       imageSrc="http://img.b2bpic.net/free-photo/brutalist-inspiration-architecture-background_23-2149162901.jpg?_wi=1"
     />
@@ -60,7 +60,7 @@ export default function LandingPage() {
       useInvertedBackground={true}
       title="Realize Your Growth Potential with Measurable Results"
       description={[
-        "Creatiq partners with Montreal entrepreneurs to turn ambitious visions into scalable, high-conversion digital ecosystems.",        "Our agency focuses on results: increased revenue, streamlined operations, and brand authority that stands out in a competitive local market."
+        "Creatiq partners with entrepreneurs to turn ambitious visions into scalable, high-conversion digital ecosystems.",        "Our agency focuses on results: increased revenue, streamlined operations, and brand authority that stands out in a competitive market."
       ]}
       buttons={[{ text: "Start Your Growth Journey", href: "/contact" }]}
     />
@@ -75,12 +75,12 @@ export default function LandingPage() {
       features={[
         {
           title: "Revenue Growth",          
-          description: "High-conversion platforms designed to turn visitors into long-term clients.",          
+          description: "High-conversion platforms designed to achieve a measurable profit increase.",          
           imageSrc: "http://img.b2bpic.net/free-photo/3d-futuristic-illustration-with-flowing-cyber-dots_1048-11939.jpg"
         },
         {
           title: "Operational Efficiency",          
-          description: "Digital tools that streamline your business workflows and save administrative time.",          
+          description: "Digital tools that streamline your business workflows, reclaiming your time.",          
           imageSrc: "http://img.b2bpic.net/free-photo/cyber-intelligence-secure-operations-center-with-usa-flag-big-screen_482257-105777.jpg?_wi=1"
         },
         {
@@ -106,7 +106,7 @@ export default function LandingPage() {
         { id: "m3", value: "6", title: "Industries", description: "Proven expertise across diverse high-growth sectors.", icon: Shield },
       ]}
       title="Proven Results"
-      description="Data-backed excellence for Montreal enterprises."
+      description="Data-backed excellence for enterprises."
     />
   </div>
 
@@ -117,6 +117,8 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         { id: "1", name: "Sarah J.", role: "Owner", company: "Plumbing Co.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/portrait-confident-businesswoman-office_23-2148452664.jpg" },
+        { id: "2", name: "Michael K.", role: "Founder", company: "Tech Solutions", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/happy-man-with-laptop-cafe_23-2148452664.jpg" },
+        { id: "3", name: "Elena V.", role: "CEO", company: "Design Studio", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-woman-with-glasses_23-2148452664.jpg" },
       ]}
       kpiItems={[
         { value: "50+", label: "Growth Projects" },
@@ -125,7 +127,7 @@ export default function LandingPage() {
       ]}
       buttons={[{ text: "Join Our Growing Community", href: "/contact" }]}
       title="The Creatiq Standard"
-      description="We turn ambitious visions into scalable, high-conversion digital ecosystems for Montreal entrepreneurs."
+      description="We turn ambitious visions into scalable, high-conversion digital ecosystems."
     />
   </div>
 
