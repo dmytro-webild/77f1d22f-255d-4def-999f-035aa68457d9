@@ -9,7 +9,7 @@ import MetricCardOne from '@/components/sections/metrics/MetricCardOne';
 import NavbarLayoutFloatingInline from '@/components/navbar/NavbarLayoutFloatingInline';
 import TestimonialCardSixteen from '@/components/sections/testimonial/TestimonialCardSixteen';
 import TextSplitAbout from '@/components/sections/about/TextSplitAbout';
-import { Award, CheckCircle, Shield } from "lucide-react";
+import { Award, CheckCircle, Shield, Languages } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -26,6 +26,12 @@ export default function LandingPage() {
         headingFontWeight="normal"
     >
       <ReactLenis root>
+        <div className="fixed bottom-6 right-6 z-50">
+          <button onClick={() => alert("Language toggle requested: English/French")} className="flex items-center gap-2 bg-foreground text-background p-3 rounded-full shadow-lg hover:scale-105 transition-transform">
+            <Languages size={24} />
+          </button>
+        </div>
+
   <div id="nav" data-section="nav">
       <NavbarLayoutFloatingInline
       navItems={[
