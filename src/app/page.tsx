@@ -68,17 +68,17 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Revenue Growth",          description: "High-conversion platforms designed to turn visitors into long-term clients.",          imageSrc: "http://img.b2bpic.net/free-photo/3d-futuristic-illustration-with-flowing-cyber-dots_1048-11939.jpg"
+          title: "Revenue Growth / Croissance des revenus",          description: "High-conversion platforms designed to turn visitors into long-term clients. / Plateformes haute conversion conçues pour transformer les visiteurs en clients fidèles.",          imageSrc: "http://img.b2bpic.net/free-photo/3d-futuristic-illustration-with-flowing-cyber-dots_1048-11939.jpg"
         },
         {
-          title: "Operational Efficiency",          description: "Digital tools that streamline your business workflows and save administrative time.",          imageSrc: "http://img.b2bpic.net/free-photo/cyber-intelligence-secure-operations-center-with-usa-flag-big-screen_482257-105777.jpg"
+          title: "Operational Efficiency / Efficacité opérationnelle",          description: "Digital tools that streamline your business workflows and save administrative time. / Outils numériques qui optimisent vos flux de travail et font gagner du temps administratif.",          imageSrc: "http://img.b2bpic.net/free-photo/cyber-intelligence-secure-operations-center-with-usa-flag-big-screen_482257-105777.jpg"
         },
         {
-          title: "Market Authority",          description: "Distinctive digital branding that positions you as a leader in your sector.",          imageSrc: "http://img.b2bpic.net/free-photo/abstract-formed-by-color-dissolving-water_1112-1924.jpg"
+          title: "Market Authority / Autorité sur le marché",          description: "Distinctive digital branding that positions you as a leader in your sector. / Image de marque numérique distinctive qui vous positionne comme un leader dans votre secteur.",          imageSrc: "http://img.b2bpic.net/free-photo/abstract-formed-by-color-dissolving-water_1112-1924.jpg"
         },
       ]}
-      title="Business Outcomes"
-      description="Focusing on the metrics that actually move your business forward."
+      title="Business Outcomes / Résultats commerciaux"
+      description="Focusing on the metrics that actually move your business forward. / Axé sur les indicateurs qui propulsent réellement votre entreprise."
     />
   </div>
 
@@ -89,12 +89,12 @@ export default function LandingPage() {
       gridVariant="uniform-all-items-equal"
       useInvertedBackground={true}
       metrics={[
-        { id: "m1", value: "100%", title: "Client Success", description: "Measured improvement in client business metrics.", icon: CheckCircle },
-        { id: "m2", value: "50+", title: "Growth Projects", description: "Completed digital transformations for local leaders.", icon: Award },
-        { id: "m3", value: "6", title: "Industries", description: "Proven expertise across diverse high-growth sectors.", icon: Shield },
+        { id: "m1", value: "100%", title: "Client Success / Succès client", description: "Measured improvement in client business metrics. / Amélioration mesurée des indicateurs de performance.", icon: CheckCircle },
+        { id: "m2", value: "50+", title: "Growth Projects / Projets de croissance", description: "Completed digital transformations for local leaders. / Transformations numériques réussies pour les leaders locaux.", icon: Award },
+        { id: "m3", value: "6", title: "Industries / Secteurs", description: "Proven expertise across diverse high-growth sectors. / Expertise avérée dans divers secteurs à forte croissance.", icon: Shield },
       ]}
-      title="Proven Results"
-      description="Data-backed excellence for Montreal enterprises."
+      title="Proven Results / Résultats prouvés"
+      description="Data-backed excellence for Montreal enterprises. / Excellence basée sur les données pour les entreprises montréalaises."
     />
   </div>
 
@@ -104,18 +104,18 @@ export default function LandingPage() {
       textboxLayout="split"
       useInvertedBackground={false}
       testimonials={[
-        { id: "1", name: "Sarah J.", role: "Owner", company: "Plumbing Co.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/portrait-confident-businesswoman-office_23-2148452664.jpg" },
-        { id: "2", name: "Marc L.", role: "CEO", company: "Restaurant Inc.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/portrait-attractive-caucasian-man-white-wall_176420-7271.jpg" },
-        { id: "3", name: "Chloe T.", role: "Manager", company: "Boutique", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/luxury-modern-apartment-with-elegant-interior-design-generated-by-ai_188544-33483.jpg" },
+        { id: "1", name: "Sarah J.", role: "Owner / Propriétaire", company: "Plumbing Co.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/portrait-confident-businesswoman-office_23-2148452664.jpg" },
+        { id: "2", name: "Marc L.", role: "CEO / PDG", company: "Restaurant Inc.", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/portrait-attractive-caucasian-man-white-wall_176420-7271.jpg" },
+        { id: "3", name: "Chloe T.", role: "Manager / Gérante", company: "Boutique", rating: 5, imageSrc: "http://img.b2bpic.net/free-photo/luxury-modern-apartment-with-elegant-interior-design-generated-by-ai_188544-33483.jpg" },
       ]}
       kpiItems={[
-        { value: "50+", label: "Growth Projects" },
-        { value: "100%", label: "Satisfaction" },
-        { value: "6+", label: "Sectors" },
+        { value: "50+", label: "Growth Projects / Projets de croissance" },
+        { value: "100%", label: "Satisfaction / Satisfaction" },
+        { value: "6+", label: "Sectors / Secteurs" },
       ]}
       buttons={[{ text: "Join Our Growing Community", href: "/contact" }]}
-      title="See the Results We Deliver"
-      description="Real outcomes for real businesses."
+      title="See the Results We Deliver / Découvrez nos résultats"
+      description="Real outcomes for real businesses. / Des résultats concrets pour des entreprises réelles."
     />
   </div>
 
@@ -123,7 +123,7 @@ export default function LandingPage() {
       <FooterLogoEmphasis
       columns={[
         { items: [{ label: "Services", href: "/services" }, { label: "Portfolio", href: "/portfolio" }, { label: "Contact", href: "/contact" }] },
-        { items: [{ label: "Privacy Policy", href: "#" }, { label: "Terms of Service", href: "#" }] },
+        { items: [{ label: "Privacy Policy / Politique de confidentialité", href: "#" }, { label: "Terms of Service / Conditions d'utilisation", href: "#" }] },
       ]}
       logoText="CREATIQ"
     />
