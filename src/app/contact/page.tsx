@@ -26,23 +26,16 @@ export default function LandingPage() {
       <NavbarLayoutFloatingInline
       navItems={[
         {
-          name: "Home",
-          id: "/",
-        },
+          name: "Home",          id: "/"},
         {
-          name: "Services",
-          id: "/services",
-        },
+          name: "Services",          id: "/services"},
         {
-          name: "Portfolio",
-          id: "/portfolio",
-        },
+          name: "Portfolio",          id: "/portfolio"},
         {
-          name: "Contact",
-          id: "/contact",
-        },
+          name: "Contact",          id: "/contact"},
       ]}
       brandName="CREATIQ"
+      button={{ text: "Contact", href: "/contact" }}
     />
   </div>
 
@@ -53,20 +46,12 @@ export default function LandingPage() {
       description="Discutons de votre projet."
       inputs={[
         {
-          name: "name",
-          type: "text",
-          placeholder: "Nom / Name",
-        },
+          name: "name",          type: "text",          placeholder: "Nom / Name"},
         {
-          name: "email",
-          type: "email",
-          placeholder: "Email",
-        },
+          name: "email",          type: "email",          placeholder: "Email"},
       ]}
       textarea={{
-        name: "message",
-        placeholder: "Votre message...",
-      }}
+        name: "message",        placeholder: "Votre message..."}}
       imageSrc="http://img.b2bpic.net/free-photo/business-owner-working-their-strategy_23-2149241282.jpg"
     />
   </div>
@@ -76,9 +61,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       title="Prêt à collaborer?"
       description={[
-        "Montréal est notre terrain de jeu.",
-        "Discutons de vos besoins spécifiques lors d'une première consultation gratuite.",
-      ]}
+        "Montréal est notre terrain de jeu.",        "Discutons de vos besoins spécifiques lors d'une première consultation gratuite."]}
     />
   </div>
 
@@ -88,29 +71,19 @@ export default function LandingPage() {
         {
           items: [
             {
-              label: "Services",
-              href: "/services",
-            },
+              label: "Services",              href: "/services"},
             {
-              label: "Portfolio",
-              href: "/portfolio",
-            },
+              label: "Portfolio",              href: "/portfolio"},
             {
-              label: "Contact",
-              href: "/contact",
-            },
+              label: "Contact",              href: "/contact"},
           ],
         },
         {
           items: [
             {
-              label: "Privacy Policy",
-              href: "#",
-            },
+              label: "Privacy Policy",              href: "#"},
             {
-              label: "Terms of Service",
-              href: "#",
-            },
+              label: "Terms of Service",              href: "#"},
           ],
         },
       ]}
