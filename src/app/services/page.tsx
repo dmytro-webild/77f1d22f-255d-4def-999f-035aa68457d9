@@ -26,23 +26,16 @@ export default function LandingPage() {
       <NavbarLayoutFloatingInline
       navItems={[
         {
-          name: "Home",
-          id: "/",
-        },
+          name: "Home",          id: "/"},
         {
-          name: "Services",
-          id: "/services",
-        },
+          name: "Services",          id: "/services"},
         {
-          name: "Portfolio",
-          id: "/portfolio",
-        },
+          name: "Portfolio",          id: "/portfolio"},
         {
-          name: "Contact",
-          id: "/contact",
-        },
+          name: "Contact",          id: "/contact"},
       ]}
       brandName="CREATIQ"
+      button={{ text: "Contact", href: "/contact" }}
     />
   </div>
 
@@ -56,15 +49,9 @@ export default function LandingPage() {
       description="Solutions numériques complètes."
       features={[
         {
-          title: "Stratégie",
-          description: "Conseil et vision.",
-          imageSrc: "http://img.b2bpic.net/free-photo/3d-digital-background-with-connecting-lines-dots_1048-11639.jpg",
-        },
+          title: "Stratégie",          description: "Conseil et vision.",          imageSrc: "http://img.b2bpic.net/free-photo/3d-digital-background-with-connecting-lines-dots_1048-11639.jpg"},
         {
-          title: "Design",
-          description: "UI/UX haute fidélité.",
-          imageSrc: "http://img.b2bpic.net/free-photo/3d-render-modern-particle-flow-background-with-cyber-dots_1048-15365.jpg",
-        },
+          title: "Design",          description: "UI/UX haute fidélité.",          imageSrc: "http://img.b2bpic.net/free-photo/3d-render-modern-particle-flow-background-with-cyber-dots_1048-15365.jpg"},
       ]}
     />
   </div>
@@ -74,9 +61,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       title="Processus"
       description={[
-        "Chaque projet suit une méthodologie rigoureuse.",
-        "De la conception au déploiement, nous accompagnons chaque étape.",
-      ]}
+        "Chaque projet suit une méthodologie rigoureuse.",        "De la conception au déploiement, nous accompagnons chaque étape."]}
     />
   </div>
 
@@ -86,29 +71,19 @@ export default function LandingPage() {
         {
           items: [
             {
-              label: "Services",
-              href: "/services",
-            },
+              label: "Services",              href: "/services"},
             {
-              label: "Portfolio",
-              href: "/portfolio",
-            },
+              label: "Portfolio",              href: "/portfolio"},
             {
-              label: "Contact",
-              href: "/contact",
-            },
+              label: "Contact",              href: "/contact"},
           ],
         },
         {
           items: [
             {
-              label: "Privacy Policy",
-              href: "#",
-            },
+              label: "Privacy Policy",              href: "#"},
             {
-              label: "Terms of Service",
-              href: "#",
-            },
+              label: "Terms of Service",              href: "#"},
           ],
         },
       ]}
